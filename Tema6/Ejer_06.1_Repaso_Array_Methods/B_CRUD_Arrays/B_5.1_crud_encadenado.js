@@ -6,3 +6,25 @@ const tareas = [
 ];
 
 //========== Ejercicio ========== 
+
+const pendientesUrgentes = tareas.map(tarea =>{ 
+
+  if(tarea.completada === false){
+
+    return {
+
+    ...tarea,
+    urgente: true
+
+    }
+
+  }
+  else { return tarea}
+
+}).filter (tarea => {
+
+  return tarea.completada === false
+
+})
+
+console.log(pendientesUrgentes)
